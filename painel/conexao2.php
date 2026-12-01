@@ -4,7 +4,7 @@ mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
 $host = 'localhost';
 $usuario = 'u948351601_fitcontrol';
-$senha = 'CEEDOU948351601';
+$senha = 'CEEDOu948351601';
 $banco = 'u948351601_fitcontrol';
 
 try {

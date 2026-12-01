@@ -215,6 +215,6 @@ require_once __DIR__ . '/painel/verifica_login.php';
 <?php include __DIR__ . '/includes_site/footer.php'; ?>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="/tcc/includes_site/jsfitcontrol.js?v=4"></script>
+<script src="/includes_site/jsfitcontrol.js?v=4"></script>
 </body>
 </html>

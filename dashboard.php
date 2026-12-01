@@ -171,5 +171,5 @@ require_once __DIR__ . '/painel/verifica_login.php';
     window.PERFIL_USUARIO = <?= json_encode($_SESSION['perfil'] ?? '') ?>;
 </script>
 
-<script src="/tcc/includes_site/jsfitcontrol.js?v=6"></script></body>
+<script src="/includes_site/jsfitcontrol.js?v=6"></script></body>
 </html>

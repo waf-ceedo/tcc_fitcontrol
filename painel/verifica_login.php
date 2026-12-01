@@ -4,6 +4,6 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 if (empty($_SESSION['usuario_id'])) {
-    header('Location: /tcc/login/index.php');
+    header('Location: /login/index.php');
     exit;
 }
